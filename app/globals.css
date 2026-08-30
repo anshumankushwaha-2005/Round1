@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* background blobs */
+.blob {
+  position: absolute;
+  background: #d4e4f7;
+  border-radius: 999px;
+  opacity: 0.5;
+  filter: blur(2px);
+}
+
+.dark .blob {
+  background: #1e2d4a;
+  opacity: 0.3;
+}
+
+/* card shadow */
+.card-shadow {
+  box-shadow: 0 10px 25px -6px rgba(30, 20, 60, 0.22);
+}
+
+/* floating keyframes */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.float-anim {
+  animation: float 5s ease-in-out infinite;
+}
+
+.float-delay-1 {
+  animation-delay: 0.8s;
+}
+
+.float-delay-2 {
+  animation-delay: 1.5s;
+}
+
+.float-delay-3 {
+  animation-delay: 2.2s;
+}
+
+.float-delay-4 {
+  animation-delay: 3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
